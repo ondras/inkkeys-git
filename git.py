@@ -44,7 +44,7 @@ def commit():
 
 
 def ebp():
-	for ch in "~/git/util/src/email-buildpackage":
+	for ch in "~/util/src/email-buildpackage":
 		keyboard.press(ch)
 		keyboard.release(ch)
 	keyboard.press(Key.enter)
